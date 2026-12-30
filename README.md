@@ -2,7 +2,7 @@
 
 行政手続きや公的制度について相談できる、公開の行政相談チャットボットです。BrightBroom が運営しています。
 
-**公開中: https://bot.brightbroom.dpdns.org**
+**公開中: https://bot.bright-broom.com**
 
 [チームみらい](https://github.com/team-mirai) の [mirai-gbot](https://github.com/team-mirai/mirai-gbot) をフォークして改変したものです（ライセンスは同じ AGPL-3.0-or-later）。
 
@@ -191,7 +191,7 @@ flowchart LR
   build --> check{"npm run check<br/>型チェック + テスト"}
   check -- "失敗" --> stopx["ビルド中止<br/>本番は前の版のまま"]
   check -- "成功" --> next["next build → OpenNext"]
-  next --> deploy["本番にデプロイ<br/>bot.brightbroom.dpdns.org"]
+  next --> deploy["本番にデプロイ<br/>bot.bright-broom.com"]
 ```
 
 `npm run build` の前に `npm run check` が自動で走るため、型エラーやテストの失敗があると Cloudflare のビルド（Workers Builds）も止まり、本番には出ません。GitHub Actions は使っていません。
